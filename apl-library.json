@@ -2,7 +2,7 @@
   "name": "requests_http_signature",
   "package": "requests-http-signature",
   "version": "1.0.0",
-  "title": "مكتبة requests_http_signature — مكتبة requests_http_signature للغة APL للغة APL",
+  "title": "مكتبة requests_http_signature للغة APL",
   "description": "مكتبة requests_http_signature للغة APL. كلمات عربية للغة APL تلف حزمة requests_http_signature.",
   "entry": "requests_http_signature_funcs.py",
   "license": "PSF-2.0",
